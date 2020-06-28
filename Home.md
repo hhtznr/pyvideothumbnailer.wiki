@@ -14,10 +14,16 @@ The optional configuration file [.pyvideothumbnailer.conf](https://github.com/hh
 # Usage
 ## Quick start
 Python Video Thumbnailer has meaningful defaults. So you can just start creating your first preview thumbnails image of an individual video file by invoking:
+
 `
 pythonvideothumbnailer.py [VIDEO FILE]
 `
 
+or to create thumbnails of all video files located in the current working directory:
+
+`
+pythonvideothumbnailer.py
+`
 
 or to create thumbnails of all video files located in a directory:
 
