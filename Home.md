@@ -70,3 +70,32 @@ The sample configuration file [.pyvideothumbnailer.conf](https://github.com/hhtz
 You need to take into account the following particularities of the ConfigParser syntax:
 * String values may **not** be put into quotes.
 * To define a Python value of `None`, meaning the parameter is explicitly not set, you need to declare it without assigning a value: `parameter =`.
+
+### List of parameters
+The following table lists the parameters recognized as command line arguments and variables in the configuration file.
+
+| Command line                      | Configuration file         | Section | Type  | Default | Explanation |
+| --------------------------------- | -------------------------- | ------- | ----- | --------| ----------- |
+| **-h, --help**                    |                            |         |       |         | Show the help message and exit. |
+| **--width _X_**                   | **width**                  | Layout  | int   | 800     | The intended width of the preview thumbnails image in px. Actual width may be slightly less due rounding upon scaling. |
+| **--columns _X_**                 | **columns**                | Layout  | int   | 4       | The number of preview thumbnail columns. |
+| **--rows _X_**                    | **rows**                   | Layout  | int   | 3       | The number of preview thumbnail rows. |
+| **---vertical-video-columns _X_** | **vertical_video_columns** | Layout  | int   |         | The number of preview thumbnail columns in place of _--column_ in case of vertical videos. |
+| **---vertical-video-rows _X_**    | **vertical_video_rows**    | Layout  | int   |         | The number of preview thumbnail rows in place of _--rows_ in case of vertical videos. |
+| **--spacing _X_**                 | **spacing**                | Layout  | int   | 2       | The spacing between and around the preview thumbnails in px. |
+| **--background-color _X_**        | **background_color**       | Layout  | str   | white   | Name or other definition of the PIL color to use for the image background, for information on accepted values see [Pillow ImageColor](https://pillow.readthedocs.io/en/stable/reference/ImageColor.html). |
+| **--header-font _X_**             | **header_font**            | Layout  | str   |         | The name of a true type font found in the system font path to use for the header text providing information on the video file and its metadata. If omitted, a built-in default font is used. |
+| **--header-font-size _X_**        | **header_font_size**       | Layout  | int   | 14      | The font size of the header font, if a true type font is specified. With the built-in font, this value is ignored. |
+| **--header-font-color _X_**       | **header_font_color**      | Layout  | str   | black   | Name or other definition of the PIL color to use for the header font, for information on accepted values see [Pillow ImageColor](https://pillow.readthedocs.io/en/stable/reference/ImageColor.html). |
+| **--timestamp-font _X_**          | **timestamp_font**         | Layout  | str   |         | The name of a true type font in the system font path to use for the preview thumbnail timestamps. If omitted, a built-in default font is used. |
+| **--timestamp-font-size _X_**     | **timestamp_font_size**    | Layout  | int   | 12      | The font size of the timestamp font, if a true type font is specified. With the built-in font, this value is ignored. |
+| **--timestamp-font-color _X_**    | **timestamp_font_color**   | Layout  | str   | white   | Name or other definition of the PIL color to use for the timestamp font, for information on accepted values see [Pillow ImageColor](https://pillow.readthedocs.io/en/stable/reference/ImageColor.html). |
+| **--timestamp-shadow-color _X_**  | **timestamp_shadow_color** | Layout  | str   | black   | Name or other definition of the PIL color to use for the shadow of the timestamps, for information on accepted values see [Pillow ImageColor](https://pillow.readthedocs.io/en/stable/reference/ImageColor.html). To suppress the shadow, define `timestamp_shadow_color =` in the configuration file. |
+| **--skip-seconds _X_**            | **skip_seconds**           | Video   | float | 10.0    | The number of seconds to skip at the beginning of the video before capturing the first preview thumbnail. |
+| **--suffix _X_**                  | **suffix**                 | File    | str   |         | An optional suffix to append to the file name of the generated preview thumbnails images. |
+| **--jpeg-quality _X_**            | **jpeg_quality**           | File    | int   | 95      | The quality of the JPEG image files that are created. |
+| **--override_existing**           | **override_existing**      | File    | bool  | False   | Override any existing image files, which have the same name as the generated images. By default, a preview thumbnails image is not created, if the file to be created already exists. |
+| **--recursive**                   | **recursive**              | File    | bool  | False   | If creating preview thumbnails of video files in a directory, process subdirectories recursively. |
+| **--output-directory _X_**        | **output_directory**       | File    | str   |         | A directory, where all created preview thumbnails images should be saved. If omitted, preview thumbnails images are saved in the same directory, where the respective video file is located. |
+| **--raise-errors**                | **raise_errors**           | Program | bool  | False   | Stop if an error occurs by raising it. By default, errors are ignored and the affected preview thumbnails image is skipped. This is useful, when processing multiple video files in a directory. |
+| **--verbose**                     |  **verbose**               | Program | bool  | False   | Print verbose information and messages. |
