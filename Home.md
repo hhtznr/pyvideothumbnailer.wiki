@@ -33,3 +33,29 @@ pythonvideothumbnailer.py --recursive [DIRECTORY CONTAINING VIDEOS]
 `
 
 If not requested otherwise using the option `--override-existing`, Python Video Thumbnailer will never overwrite any existing image files with the same file name as the image files that it would create.
+
+## Parameters
+
+### Order of precedence
+Parameters are considered in the following order of precedence:
+1. Command line arguments
+2. Parameters specified in the configuration file [.pyvideothumbnailer.conf](https://github.com/hhtznr/pyvideothumbnailer/blob/master/.pyvideothumbnailer.conf) in the user's home directory
+3. Built-in defaults
+
+The video file name or the directory, where multiple videos are located, always need to be specified as parameter on the command line.
+
+### Command line arguments
+To print the list of command line arguments, run:
+
+`
+pythonvideothumbnailer.py --help
+`
+
+### Configuration file
+The configuration file uses the INI syntax recognized by the Python [ConfigParser](https://docs.python.org/3/library/configparser.html). The parameters have the same names as the command line arguments, but use underscores `_` in place of dashes `-` between the words and have no leading dashes `--`. The parameters are organized into sections in square brackets `[SECTION]` and may not be defined outside of the respective section as they will not be recognized otherwise.
+
+The sample configuration file [.pyvideothumbnailer.conf](https://github.com/hhtznr/pyvideothumbnailer/blob/master/.pyvideothumbnailer.conf) contains explanations on all parameters and the parameters commented out.
+
+You need to take into account the following particularities of the ConfigParser syntax:
+* String values may **not** be put into quotes.
+* To define a Python value of `None`, meaning the parameter is explicitly not set, you need to declare it without assigning a value: `parameter =`.
