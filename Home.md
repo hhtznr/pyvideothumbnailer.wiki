@@ -1,5 +1,10 @@
 **Pyhton Video Thumbnailer** is a command line tool for creating video preview thumbnails. It can be used to create preview images of individual video files, videos located in a directory and optionally its subdirectories. It is based on [MoviePy](https://github.com/Zulko/moviepy), [MediaInfo](https://github.com/sbraz/pymediainfo) and the PIL fork [Pillow](https://python-pillow.org/).
 
+This is an example of a preview thumbnails image of [Big Buck Bunny](https://peach.blender.org/):
+![Preview thumbnails of Big Buck Bunny](https://user-images.githubusercontent.com/57875126/85954339-05562580-b977-11ea-84c8-971f9e824fa3.jpg)
+
+The image was created using the built-in defaults with the exception of the header and timestamp font, which was set to _DejaVuSans.ttf_.
+
 # Installation
 [Python 3](https://www.python.org/downloads/) needs to be installed in order to run Pyhton Video Thumbnailer. If not found as packages in the repository of your Linux distro, the dependencies [MoviePy](https://github.com/Zulko/moviepy), [MediaInfo](https://github.com/sbraz/pymediainfo) and [Pillow](https://python-pillow.org/) can be installed using the _Python Package Installer_:
 
