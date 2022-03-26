@@ -12,7 +12,7 @@ The image was created using the built-in defaults with the exception of the head
 pip3 install moviepy pymediainfo Pillow
 `
 
-All code of Python Video Thumbnailer is contained in the file [pyvideothumbnailer.py](https://github.com/hhtznr/pyvideothumbnailer/blob/master/pyvideothumbnailer.py). It can be placed in `/usr/local/bin` or another directory on the system PATH variable and be made executable. Alternatively, it can be invoked by supplying its path as argument to the Python interpreter `python3`.
+All code of Python Video Thumbnailer is contained in the file [pyvideothumbnailer](https://github.com/hhtznr/pyvideothumbnailer/blob/master/pyvideothumbnailer). It can be placed in `/usr/local/bin` or another directory on the system PATH variable and be made executable. Alternatively, it can be invoked by supplying its path as argument to the Python interpreter `python3`.
 
 The optional configuration file [.pyvideothumbnailer.conf](https://github.com/hhtznr/pyvideothumbnailer/blob/master/.pyvideothumbnailer.conf) needs to be placed in the user's home directory.
 
@@ -21,26 +21,26 @@ The optional configuration file [.pyvideothumbnailer.conf](https://github.com/hh
 Python Video Thumbnailer has meaningful defaults. So you can just start creating your first preview thumbnails image of an individual video file by invoking:
 
 `
-pythonvideothumbnailer.py [VIDEO FILE]
+pyvideothumbnailer [VIDEO FILE]
 `
 
 or to create thumbnails of all video files located in the current working directory:
 
 `
-pythonvideothumbnailer.py
+pyvideothumbnailer
 `
 
 or to create thumbnails of all video files located in a directory:
 
 `
-pythonvideothumbnailer.py [DIRECTORY CONTAINING VIDEOS]
+pyvideothumbnailer [DIRECTORY CONTAINING VIDEOS]
 `
 
 
 or in case that you want to create previews of videos in subdirectories as well:
 
 `
-pythonvideothumbnailer.py --recursive [DIRECTORY CONTAINING VIDEOS]
+pyvideothumbnailer --recursive [DIRECTORY CONTAINING VIDEOS]
 `
 
 If not requested otherwise using the option `--override-existing`, Python Video Thumbnailer will never overwrite any existing image files with the same file name as the image files that it would create.
@@ -59,7 +59,7 @@ The video file name or the directory, where multiple videos are located, always 
 To print the list of command line arguments, run:
 
 `
-pythonvideothumbnailer.py --help
+pyvideothumbnailer --help
 `
 
 ### Configuration file
