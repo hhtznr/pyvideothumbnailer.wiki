@@ -45,6 +45,8 @@ pyvideothumbnailer --recursive [DIRECTORY CONTAINING VIDEOS]
 
 If not requested otherwise using the option `--override-existing`, Python Video Thumbnailer will never overwrite any existing image files with the same file name as the image files that it would create.
 
+The parameters `--comment-text` and `--comment-label` can be used to add a user-defined comment at the bottom of the header with the video metadata.
+
 ## Parameters
 
 ### Order of precedence
