@@ -103,3 +103,9 @@ The following table lists the parameters recognized as command line arguments an
 | **--output-directory _X_**        | **output_directory**       | File    | str   |         | A directory, where all created preview thumbnails images should be saved. If omitted, preview thumbnails images are saved in the same directory, where the respective video file is located. |
 | **--raise-errors**                | **raise_errors**           | Program | bool  | False   | Stop if an error occurs by raising it. By default, errors are ignored and the affected preview thumbnails image is skipped. This is useful, when processing multiple video files in a directory. |
 | **--verbose**                     |  **verbose**               | Program | bool  | False   | Print verbose information and messages. |
+
+# Ubuntu PPA
+
+pyvideothumbnailer is available for Ubuntu 22.04 LTS (Jammy Jellyfish) from this [Ubuntu PPA](https://launchpad.net/~haraldhetzner/+archive/ubuntu/ppa).
+
+Dependencies: python3 (>= 3.7.0), python3-pymediainfo, python3-moviepy, python3-pil
