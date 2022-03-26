@@ -143,7 +143,7 @@ pyvideothumbnailer --background-color black --header-font-color white  bbb_sunfl
 **Preview image width of 1024 pixels and 5 x 4 preview thumbnails:**
 
 `
-pyvideothumbnailer --width 1024 --columns 5 --rows 4  bbb_sunflower_1080p_60fps_normal.mp4
+pyvideothumbnailer --width 1024 --columns 5 --rows 4 bbb_sunflower_1080p_60fps_normal.mp4
 `
 
 ![bbb_sunflower_1080p_60fps_normal mp4_example4](https://user-images.githubusercontent.com/57875126/160254062-5b81e288-584d-4ae6-8bfd-dacbad3e7b8c.jpg)
