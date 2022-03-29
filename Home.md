@@ -104,6 +104,31 @@ The following table lists the parameters recognized as command line arguments an
 | **--raise-errors**                | **raise_errors**           | Program | bool  | False   | Stop if an error occurs by raising it. By default, errors are ignored and the affected preview thumbnails image is skipped. This is useful, when processing multiple video files in a directory. |
 | **--verbose**                     |  **verbose**               | Program | bool  | False   | Print verbose information and messages. |
 
+## Automatic preview thumbnails image generation (Linux)
+
+On Linux, [incrond](https://github.com/ar-/incron) can be used to automatically generate preview thumbnails of new video files created in, copied or moved to a directory (e.g. web upload) with pyvideothumbnailer.
+
+The first step is editing `/etc/incron.allow` and add the name of the user who will own the video and preview files and run pyvideothumbnailer. This enables the user to make use of incrond.
+
+The second step is editing the `incrontab` of this user. As the user run:
+
+```
+incrontab -e
+```
+
+Let's assume that we expect video files to be uploaded to `/srv/videos/upload` and we would like to have the preview thumbnails images being available in `/srv/videos/preview`. In this case we add the following line to the user's incrontab.
+
+```
+/srv/videos/upload     IN_CREATE,IN_MOVED_TO     pyvideothumbnailer --output-directory /srv/videos/preview $@/$#
+```
+
+* `IN_CREATE` will trigger a the command if a file or directory is created in the watched directory `/srv/videos/upload`
+* `IN_MOVED_TO` will trigger the command if a file or directory is moved to the watched directory `/srv/videos/upload`
+* `$@` is a special variable representing the watched filesystem path (in this case `/srv/videos/upload`)
+* `$#` is a special variable representing the event-related file name (in this case a file created in or moved/copied to `/srv/videos/upload`)
+
+From now on, incrond will call pyvideothumbnailer to create a preview thumbnails image in `/srv/videos/preview` each time that a video file is created in or moved/copied to the watched directory `/srv/videos/upload`.
+
 # Examples
 
 Here are a few examples of preview thumbnails of [Big Buck Bunny](https://peach.blender.org/) demonstrating the layout options of pyvideothumbnailer.
