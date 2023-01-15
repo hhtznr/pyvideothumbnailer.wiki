@@ -6,13 +6,11 @@ This is an example of a preview thumbnails image of [Big Buck Bunny](https://pea
 The image was created using the built-in defaults with the exception of the header and timestamp font, which was set to _DejaVuSans.ttf_.
 
 # Installation
-[Python 3](https://www.python.org/downloads/) needs to be installed in order to run Pyhton Video Thumbnailer. If not found as packages in the repository of your Linux distro, the dependencies [PyAV](https://github.com/PyAV-Org/PyAV), [MediaInfo](https://github.com/sbraz/pymediainfo) and [Pillow](https://python-pillow.org/) can be installed using the _Python Package Installer_:
+[Python 3](https://www.python.org/downloads/) needs to be installed in order to run Pyhton Video Thumbnailer. Python Video Thumbnailer from [PyPI](https://pypi.org/project/pyvideothumbnailer/) can be installed using the _Python Package Installer_:
 
 `
-pip3 install av pymediainfo Pillow
+python3 -m pip install pyvideothumbnailer
 `
-
-All code of Python Video Thumbnailer is contained in the file [pyvideothumbnailer](https://github.com/hhtznr/pyvideothumbnailer/blob/master/pyvideothumbnailer). It can be placed in `/usr/local/bin` or another directory on the system PATH variable and be made executable. Alternatively, it can be invoked by supplying its path as argument to the Python interpreter `python3`.
 
 The optional configuration file [.pyvideothumbnailer.conf](https://github.com/hhtznr/pyvideothumbnailer/blob/master/.pyvideothumbnailer.conf) needs to be placed in the user's home directory.
 
