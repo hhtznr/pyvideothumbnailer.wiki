@@ -8,9 +8,16 @@ The image was created using the built-in defaults with the exception of the head
 # Installation
 [Python 3](https://www.python.org/downloads/) needs to be installed in order to run Pyhton Video Thumbnailer. Python Video Thumbnailer can be installed from [PyPI](https://pypi.org/project/pyvideothumbnailer/) using the _Python Package Installer_:
 
-`
+```
 python3 -m pip install pyvideothumbnailer
-`
+```
+
+As of [Ubuntu](https://ubuntu.com/) 22.04 LTS (Jammy Jellyfish), Ubuntu users can alternatively install the DEB package from this [Ubuntu PPA](https://launchpad.net/~haraldhetzner/+archive/ubuntu/ppa). Dependencies: python3 (>= 3.7.0), python3-pymediainfo, python3-av, python3-pil
+
+```
+sudo add-apt-repository ppa:haraldhetzner/ppa
+sudo apt update
+```
 
 The optional configuration file [.pyvideothumbnailer.conf](https://github.com/hhtznr/pyvideothumbnailer/blob/master/.pyvideothumbnailer.conf) needs to be placed in the user's home directory.
 
@@ -171,9 +178,3 @@ pyvideothumbnailer --width 1024 --columns 5 --rows 4 bbb_sunflower_1080p_60fps_n
 `
 
 ![bbb_sunflower_1080p_60fps_normal mp4_example4](https://user-images.githubusercontent.com/57875126/160254062-5b81e288-584d-4ae6-8bfd-dacbad3e7b8c.jpg)
-
-# Ubuntu PPA
-
-pyvideothumbnailer is available for Ubuntu 22.04 LTS (Jammy Jellyfish) from this [Ubuntu PPA](https://launchpad.net/~haraldhetzner/+archive/ubuntu/ppa).
-
-Dependencies: python3 (>= 3.7.0), python3-pymediainfo, python3-av, python3-pil
