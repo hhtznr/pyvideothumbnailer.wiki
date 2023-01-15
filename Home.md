@@ -6,7 +6,7 @@ This is an example of a preview thumbnails image of [Big Buck Bunny](https://pea
 The image was created using the built-in defaults with the exception of the header and timestamp font, which was set to _DejaVuSans.ttf_.
 
 # Installation
-[Python 3](https://www.python.org/downloads/) needs to be installed in order to run Pyhton Video Thumbnailer. Python Video Thumbnailer from [PyPI](https://pypi.org/project/pyvideothumbnailer/) can be installed using the _Python Package Installer_:
+[Python 3](https://www.python.org/downloads/) needs to be installed in order to run Pyhton Video Thumbnailer. Python Video Thumbnailer can be installed from [PyPI](https://pypi.org/project/pyvideothumbnailer/) using the _Python Package Installer_:
 
 `
 python3 -m pip install pyvideothumbnailer
